@@ -1,0 +1,32 @@
+{{define "heads.html"}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Heads</title>
+</head>
+<style>
+    body {
+        image-rendering: pixelated;
+    }
+</style>
+<body>
+<div>
+    <h1>Heads</h1>
+    <form id="addForm">
+        <input type="text" id="addName" placeholder="Username" autocomplete="off" required>
+        <button type="submit">Add</button>
+    </form>
+    <p>
+        <h1>Example</h1>
+        /avatar?name=Notch<br>
+        /avatar?nick=Notch<br>
+        /heads/list
+    </p>
+    <p>Total: <span id="count">0</span></p>
+    <div id="grid"></div>
+</div>
+<script src="/static/heads.js"></script>
+</body>
+</html>
+{{end}}
